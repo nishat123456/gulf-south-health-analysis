@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+db/*.db
+visualizations/*.html
+Presentation.pptx
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.env
